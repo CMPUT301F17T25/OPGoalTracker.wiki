@@ -6,3 +6,6 @@ User Interface Mockup:
 * This page shows all the hobby events appear on the previous activity (blue pin) including the user's hobby events (red pin)
 
 ![](https://i.imgur.com/Gm5peDP.png)
+
+* This page shows a contact list when the "followed" button on click. User can view a list of friends and click for detail if user wants to view recent hobby events related to this person. User can also click + button to add a follow a new person.
+![](https://i.imgur.com/VkHnC7h.png)
