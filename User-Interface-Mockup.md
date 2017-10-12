@@ -12,3 +12,6 @@ User Interface Mockup:
 
 * This page shows a contact list when the "follower" button on click. Users are able to view who is following her/him and accept\decline a new friend request, once the user accept the request, a new contact list will be append to this page.
 ![](https://i.imgur.com/3sVZKF3.png)
+
+* This page allows user to add a new friend by searching her/his user ID, the app also recommends user to follow his/her follower on the top of the activity
+![](https://i.imgur.com/tYeoCDB.png)
