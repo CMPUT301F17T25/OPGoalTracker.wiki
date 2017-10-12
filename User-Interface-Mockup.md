@@ -24,3 +24,5 @@ User Interface Mockup:
 
 * User can click the menu button anytime whenever there is a menu button on the top left corner, this page shows a pop up window with clickable options and a user name card. Menu is clickable and it will bring users to the corresponding page, and if user click the name card, the app will jump into a "my account " page.
 ![](https://i.imgur.com/FT0wUhh.png)
+* After clicked on nameCard, a Account page comes out and user has options to edit his/her personal information or logout.
+![](https://i.imgur.com/gkVcyFD.png)
