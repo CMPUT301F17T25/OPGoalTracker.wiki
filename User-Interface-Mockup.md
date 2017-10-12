@@ -20,4 +20,4 @@ User Interface Mockup:
  ![](https://i.imgur.com/DRXvKFw.png)
 
 * When user click a specific user she/he followed , the app jumps to this page, user can view the latest hobby event he/she posted.User can also click the top right button which will lead user to a map that contains all the hobby events showed on the previous page.
-![](https://i.imgur.com/lVp0HEV.png)
+![](https://i.imgur.com/fHD22V2.png)
