@@ -1,10 +1,21 @@
-
 User Interface Mockup:
+* This is the Habit page. Basically, this page has a list to show all habits the user created. The task need to recur today will show on the top, in the category named "ToDo". Other habits are in the category "Not For Today" following the "ToDo" list. Each habit will show the title and the reason. User can click the floating button with "+" sign to add a new habit, or click one habit to see the detail and visual statistical status. In the detail page, user can also edit or delete it.
+![](https://imgur.com/il4uAiE)
+
+* This is Add New Habit Plan page. In this page, the user can add new habit. The user can add a title, a reason (optional), a start date, and can set recur period. After click create, it will be saved, and return to the Habit page.
+![](https://imgur.com/Qhd2kac)
+
+* This is a Detail page. The user can see the details of their habit, and can edit them. Simply delete the origin content and refill the new content, then click save button. After saving, it will return to Habit page. This page also has the statistical graph to show the progress. It demonstrate in the total progress, how many times the user finished task, and how many times the user skipped it (didn't achieve the task).
+![](https://imgur.com/gpYzZVt)
+![](https://imgur.com/R3q3ObV)
+
+* If the user click the trash bin, this will delete the habit with a prompt asking conformation before execute it.
+![](https://imgur.com/GUHCHXS) 
+
 * This is the Friends Activity page which includes all habit +  habit events posted by your friends. Users can click the map button (2) then jump into a map that shows the location of  habit events , and click the menu button (1) which leads user to a menu page.
-
 ![](https://i.imgur.com/9VdSmN1.png)
-* This page shows all the  habit events appear on the previous activity (blue pin) including the user's  habit events (red pin)
 
+* This page shows all the habit events appear on the previous activity (blue pin) including the user's  habit events (red pin)
 ![](https://i.imgur.com/Gm5peDP.png)
 
 * This page shows a contact list when the "followed" button on click. User can view a list of friends and click for detail if user wants to view recent  habit events related to this person. User can also click + button to add a follow a new person.
@@ -24,5 +35,6 @@ User Interface Mockup:
 
 * User can click the menu button anytime whenever there is a menu button on the top left corner, this page shows a pop up window with clickable options and a user name card. Menu is clickable and it will bring users to the corresponding page, and if user click the name card, the app will jump into a "my account " page.
 ![](https://i.imgur.com/FT0wUhh.png)
+
 * After clicked on nameCard, a Account page comes out and user has options to edit his/her personal information or logout.
 ![](https://i.imgur.com/gkVcyFD.png)
