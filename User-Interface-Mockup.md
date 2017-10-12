@@ -1,16 +1,31 @@
-User Interface Mockup:
+# User Interface Mockup:
 * This is the Habit page. Basically, this page has a list to show all habits the user created. The task need to recur today will show on the top, in the category named "ToDo". Other habits are in the category "Not For Today" following the "ToDo" list. Each habit will show the title and the reason. User can click the floating button with "+" sign to add a new habit, or click one habit to see the detail and visual statistical status. In the detail page, user can also edit or delete it.
 ![](https://i.imgur.com/il4uAiE.png)
 
-* This is Add New Habit Plan page. In this page, the user can add new habit. The user can add a title, a reason (optional), a start date, and can set recur period. After click create, it will be saved, and return to the Habit page.
+* This is Add New Habit Plan page. In this page, the user can add new habit. The user can add a title (with character number restrict), a reason (optional, with character number restrict), a start date, and can set recur period. After click create, it will be saved, and return to the Habit page.
 ![](https://i.imgur.com/Qhd2kac.png)
 
 * This is a Detail page. The user can see the details of their habit, and can edit them. Simply delete the origin content and refill the new content, then click save button. After saving, it will return to Habit page. This page also has the statistical graph to show the progress. It demonstrate in the total progress, how many times the user finished task, and how many times the user skipped it (didn't achieve the task).
 ![](https://i.imgur.com/gpYzZVt.png)
 ![](https://i.imgur.com/R3q3ObV.png)
 
-* If the user click the trash bin, this will delete the habit with a prompt asking conformation before execute it.
+* If the user click the trash bin at the up-right corner, this will delete the habit with a prompt asking conformation before execute it.
 ![](https://i.imgur.com/GUHCHXS.png) 
+
+* This is Habit Events page. This page is a list of habit events of the user sorted in reverse chronological order. The floating button on the down-right corner is for adding new habit event. The buttons on the up-right corner are for searching and showing events on map.
+![](https://i.imgur.com/aa6q5rG.png)
+
+* If the user press the search button on the up-right corner, this will invoke a dialog to ask the user enter a keyword of comment or select a type of habit with spinner (drop down picker). After click search button, it will update the Habit Events page with the list of result.
+![](https://i.imgur.com/lyXe553.png)
+
+* This is Add New Habit Event page. It will show if the user press the floating button with "+". In this page, the user can upload a photo (optional), choose a habit by using spinner (drop down picker), add a comment (with character number restrict), and select upload current location or not. After press create button, it will return to Habit Events button.
+![](https://i.imgur.com/xtbiYmE.png)
+
+* This is Habit Event Detail page. The user can edit the content they filled, uncheck the checkbox, or update the photo. After press save button. It will return to Habit Events page. 
+![](https://i.imgur.com/Q8uGFE3.png)
+
+* If the user press the trash bin on the up-right corner of the Habit Event Detail page, this will delete the habit with a prompt asking conformation before execute it.
+![](https://i.imgur.com/YdIrI0x.png)
 
 * This is the Friends Activity page which includes all habit +  habit events posted by your friends. Users can click the map button (2) then jump into a map that shows the location of  habit events , and click the menu button (1) which leads user to a menu page.
 ![](https://i.imgur.com/9VdSmN1.png)
