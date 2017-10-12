@@ -15,3 +15,6 @@ User Interface Mockup:
 
 * This page allows user to add a new friend by searching her/his user ID, the app also recommends user to follow his/her follower on the top of the activity
 ![](https://i.imgur.com/tYeoCDB.png)
+
+* When user searched a new friend, a small contact card pops up and ask user whether follow him/her or not
+ ![](https://i.imgur.com/DRXvKFw.png)
