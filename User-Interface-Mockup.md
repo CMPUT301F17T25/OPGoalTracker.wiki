@@ -11,4 +11,4 @@ User Interface Mockup:
 ![](https://i.imgur.com/VkHnC7h.png)
 
 * This page shows a contact list when the "follower" button on click. Users are able to view who is following her/him and accept\decline a new friend request, once the user accept the request, a new contact list will be append to this page.
-![](https://i.imgur.com/NkiMcJR.png)
+![](https://i.imgur.com/OQ0X38i.png)
