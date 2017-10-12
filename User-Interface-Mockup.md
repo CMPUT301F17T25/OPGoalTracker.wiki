@@ -19,5 +19,5 @@ User Interface Mockup:
 * When user searched a new friend, a small contact card pops up and ask user whether follow him/her or not
  ![](https://i.imgur.com/DRXvKFw.png)
 
-* When user click a specific user she/he followed , the app jumps to this page, user can view the latest hobby event he/she posted.
+* When user click a specific user she/he followed , the app jumps to this page, user can view the latest hobby event he/she posted.User can also click the top right button which will lead user to a map that contains all the hobby events showed on the previous page.
 ![](https://i.imgur.com/lVp0HEV.png)
