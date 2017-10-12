@@ -9,3 +9,6 @@ User Interface Mockup:
 
 * This page shows a contact list when the "followed" button on click. User can view a list of friends and click for detail if user wants to view recent hobby events related to this person. User can also click + button to add a follow a new person.
 ![](https://i.imgur.com/VkHnC7h.png)
+
+* This page shows a contact list when the "follower" button on click. Users are able to view who is following her/him and accept\decline a new friend request, once the user accept the request, a new contact list will be append to this page.
+![](https://i.imgur.com/NkiMcJR.png)
