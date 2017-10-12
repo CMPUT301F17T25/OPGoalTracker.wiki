@@ -1,13 +1,13 @@
 
 User Interface Mockup:
-* This is the Friends Activity page which includes all hobby + hobby events posted by your friends. Users can click the map button (2) then jump into a map that shows the location of hobby events , and click the menu button (1) which leads user to a menu page.
+* This is the Friends Activity page which includes all habit +  habit events posted by your friends. Users can click the map button (2) then jump into a map that shows the location of  habit events , and click the menu button (1) which leads user to a menu page.
 
 ![](https://i.imgur.com/9VdSmN1.png)
-* This page shows all the hobby events appear on the previous activity (blue pin) including the user's hobby events (red pin)
+* This page shows all the  habit events appear on the previous activity (blue pin) including the user's  habit events (red pin)
 
 ![](https://i.imgur.com/Gm5peDP.png)
 
-* This page shows a contact list when the "followed" button on click. User can view a list of friends and click for detail if user wants to view recent hobby events related to this person. User can also click + button to add a follow a new person.
+* This page shows a contact list when the "followed" button on click. User can view a list of friends and click for detail if user wants to view recent  habit events related to this person. User can also click + button to add a follow a new person.
 ![](https://i.imgur.com/VkHnC7h.png)
 
 * This page shows a contact list when the "follower" button on click. Users are able to view who is following her/him and accept\decline a new friend request, once the user accept the request, a new contact list will be append to this page.
@@ -19,5 +19,8 @@ User Interface Mockup:
 * When user searched a new friend, a small contact card pops up and ask user whether follow him/her or not
  ![](https://i.imgur.com/DRXvKFw.png)
 
-* When user click a specific user she/he followed , the app jumps to this page, user can view the latest hobby event he/she posted.User can also click the top right button which will lead user to a map that contains all the hobby events showed on the previous page.
+* When user click a specific user she/he followed , the app jumps to this page, user can view the latest hobby event he/she posted.User can also click the top right button which will lead user to a map that contains all the  habit events showed on the previous page.
 ![](https://i.imgur.com/fHD22V2.png)
+
+* User can click the menu button anytime whenever there is a menu button on the top left corner, this page shows a pop up window with clickable options and a user name card. Menu is clickable and it will bring users to the corresponding page, and if user click the name card, the app will jump into a "my account " page.
+![](https://i.imgur.com/FT0wUhh.png)
