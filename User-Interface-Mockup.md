@@ -2,7 +2,7 @@
 User Interface Mockup:
 * This is the Friends Activity page which includes all hobby + hobby events posted by your friends. Users can click the map button (2) then jump into a map that shows the location of hobby events , and click the menu button (1) which leads user to a menu page.
 
-![](https://i.imgur.com/1Bshyto.png)
+![](https://i.imgur.com/9VdSmN1.png)
 * This page shows all the hobby events appear on the previous activity (blue pin) including the user's hobby events (red pin)
 
 ![](https://i.imgur.com/Gm5peDP.png)
@@ -18,3 +18,6 @@ User Interface Mockup:
 
 * When user searched a new friend, a small contact card pops up and ask user whether follow him/her or not
  ![](https://i.imgur.com/DRXvKFw.png)
+
+* When user click a specific user she/he followed , the app jumps to this page, user can view the latest hobby event he/she posted.
+![](https://i.imgur.com/lVp0HEV.png)
