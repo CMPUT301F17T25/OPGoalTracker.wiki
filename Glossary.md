@@ -36,6 +36,7 @@
  Trash Bin Button  | a button looks like a trash bin, usually used to delete the item that is currently showing
  Search Button   | a button looks like a optical len, used to invoke search bar
  Map Button   | a button looks like a paper map, used to invoke Geolocation and Map page
+ Search bar  | a area that use can fill in keyword for searching comments
  
  
  ### **External reference and open source license**   
