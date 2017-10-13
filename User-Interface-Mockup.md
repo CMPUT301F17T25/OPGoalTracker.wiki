@@ -61,6 +61,11 @@
 * When user click a specific user she/he followed , the app jumps to this page, user can view the latest hobby event he/she posted.User can also click the top right button which will lead user to a map that contains all the  habit events showed on the previous page.
 ![](https://i.imgur.com/fHD22V2.png)
 
+# Geolocation and Maps
+
+* Every time pressing the Map button on the up-right corner of the user's Habit Events history or friend's Habit Events, it will bring the user to this page. This page will show the habit events of the user or his/her followed friends depending on which entry did they enter (from the user's Habit Events page or friend's Habit Events page). The upper half screen will show the map, and the habit events within 5 Km from current location will be shown as red and the selected one will be marked as yellow, while others will be as blue. The lower half screen will show the contents of the selected habit event (user ID and avatar, habit type, comment, photo, location and date).
+![](https://i.imgur.com/rSFMEkJ.png)
+
 # Menu
 * User can click the menu button anytime whenever there is a menu button on the top left corner, this page shows a pop up window with clickable options and a user name card. Menu is clickable and it will bring users to the corresponding page, and if user click the name card, the app will jump into a "my account " page.
 ![](https://i.imgur.com/FT0wUhh.png)
