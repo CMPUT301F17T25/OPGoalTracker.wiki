@@ -12,8 +12,30 @@
 + US 02.05.01 Edit Habit Event
 + US 02.06.01 Delete Habit Event
 + US 02.07.01 Limit on Image
++ US 02.08.01 Admin Edit Event
 
 ### Profile
++ US 03.01.01 Uniquely Identifiable
++ US 03.02.01 Edit Profile
+
+### Habit, Following and Sharing
++ US 04.01.01 View Self Habit History
++ US 04.02.01 Filter Habit List
++ US 04.03.01 Filter By Keyword
+
+### Habit Following and Sharing
++ US 05.01.01 Ask to Follow
++ US 05.02.01 Accept Follower
++ US 05.03.01 Following Habit List
+
+### Geolocation and Maps
++ US 06.01.01 Attach Event Location
++ US 06.02.01 Own Habit Events Mapped
++ US 06.03.01 Following Events Mapped
++ US 06.04.01 Highlight Event Around
+
+### Offline Behavior
++ US 07.01.01 Change Habit Offline
 
 ### Register, Log in and out
 + US 08.01.01 Register 
@@ -253,6 +275,24 @@
 | Exceptions |   |
 
 
+| Use ID | US 02.08.01 |
+| --- | --- |
+| Use Case Name | Admin Edit Event |
+| Primary Actors | System Admin |
+| Goal | Edits a participant&#39;s Habit event |
+| Trigger | System Admin decides to edit a participant&#39;s habit event |
+| Precondition | None |
+| Postcondition | The participant&#39;s habit event is edited |
+| Basic flow |
+1. The system admin find something wrong with an event and clicks on edit
+2. The system admin makes the changes to the event in a similar fashion to how the participant would be able to edit it
+3. The systems admin clicks the update button
+4. System modifies the event and sends it to the server
+5. The systems admin is shown the edited habit event
+ |
+| Exceptions | 4.Internet Connection offline4. Elastic search server Error |
+| Related Use | US 02.05.01 Edit Habit Event |
+
 
 | Use ID | US 03.01.01 |
 | --- | --- |
@@ -273,6 +313,7 @@
 
 | Use Case Name | US 03.02.01 |
 | --- | --- |
+| Use Case Name | Edit Profile |
 | Primary Actors | Participant |
 | Goal | Edits a participant&#39;s profile |
 | Trigger | System Admin decides to edit a participant&#39;s habit event |
@@ -478,25 +519,6 @@
  |
 | Exceptions | 2. ElasticSearch Server Error |
 | Related Case Use | US 01.01.01 Add New HabitUS 01.04.01 Edit HabitUS 01.05.01 Delete HabitUS 02.01.01 Add New Habit EventUS 02.05.01 Edit Habit EventUS 02.06.01 Delete Habit EventUS 06.01.01 Attach event location |
-
-
-
-| Use Case Name | US 02.08.01 Admin Edit Event |
-| --- | --- |
-| Primary Actors | System Admin |
-| Goal | Edits a participant&#39;s Habit event |
-| Trigger | System Admin decides to edit a participant&#39;s habit event |
-| Precondition | None |
-| Postcondition | The participant&#39;s habit event is edited |
-| Basic flow |
-1. The system admin find something wrong with an event and clicks on edit
-2. The system admin makes the changes to the event in a similar fashion to how the participant would be able to edit it
-3. The systems admin clicks the update button
-4. System modifies the event and sends it to the server
-5. The systems admin is shown the edited habit event
- |
-| Exceptions | 4.Internet Connection offline4. Elastic search server Error |
-| Related Use | US 02.05.01 Edit Habit Event |
 
 
 
