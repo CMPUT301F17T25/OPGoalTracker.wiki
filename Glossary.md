@@ -35,7 +35,7 @@
 [GPS](https://developer.android.com/reference/android/location/Location.html)
 [Camera](https://developer.android.com/guide/topics/media/camera.html)     
 
-**related products**: 
+**Related products**: 
 [theHabitHub](http://www.thehabithub.com/)
 
 
