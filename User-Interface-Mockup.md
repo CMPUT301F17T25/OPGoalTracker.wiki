@@ -1,8 +1,3 @@
-# Storyboard:
-![](https://i.imgur.com/1ZWMB9k.png)
-
-
-
 
 # User Interface Mockup:
 * This is the first page when user launch this app, Log in page, user are expected to enter their user name and password to log in as their personal OPGoalTracker account.
