@@ -1,7 +1,8 @@
  Name | Definition 
  ---- |------
  OPGoalTracker  | Name of this application 
- Participant/User  | People who uses the app for its intended purposes. 
+ Participant/User  | People who uses the app for its intended purposes
+ Administrator   | A class of account used to manage restrictions of the app
  Habit  | a single habit goal
  Habit event  | actions done under this habit goal
  Habit Plan  |  Plan lists what date the habit should regularly occur
