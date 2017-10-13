@@ -1,11 +1,12 @@
 
-# User Interface Mockup:
+# Profile
 * This is the first page when user launch this app, Log in page, user are expected to enter their user name and password to log in as their personal OPGoalTracker account.
 ![](https://i.imgur.com/hs9Uai3.png)
 
 * This is the register page when user click "sign up" button, this activity request user to create their own account by entering a unique user ID , a password and a email address.
 ![](https://i.imgur.com/DxWaxXW.png)
 
+# Habit
 * This is the Habit page. Basically, this page has a list to show all habits the user created. The task need to recur today will show on the top, in the category named "ToDo". Other habits are in the category "Not For Today" following the "ToDo" list. Each habit will show the title and the reason. User can click the floating button with "+" sign to add a new habit, or click one habit to see the detail and visual statistical status. In the detail page, user can also edit or delete it.
 ![](https://i.imgur.com/il4uAiE.png)
 
@@ -19,6 +20,7 @@
 * If the user click the trash bin at the up-right corner, this will delete the habit with a prompt asking conformation before execute it.
 ![](https://i.imgur.com/GUHCHXS.png) 
 
+# Habit Events
 * This is Habit Events page. This page is a list of habit events of the user sorted in reverse chronological order. The floating button on the down-right corner is for adding new habit event. The buttons on the up-right corner are for searching and showing events on map.
 ![](https://i.imgur.com/aa6q5rG.png)
 
@@ -34,9 +36,9 @@
 * If the user press the trash bin on the up-right corner of the Habit Event Detail page, this will delete the habit with a prompt asking conformation before execute it.
 ![](https://i.imgur.com/YdIrI0x.png)
 
+# Following and Sharing
 * This is the Friends Activity page which includes all habit +  habit events posted by your friends. Users can click the map button (2) then jump into a map that shows the location of  habit events , and click the menu button (1) which leads user to a menu page.
 ![](https://i.imgur.com/9VdSmN1.png)
-
 
 * This page shows a contact list when the "followed" button on click. User can view a list of friends and click for detail if user wants to view recent  habit events related to this person. User can also click + button to add a follow a new person.
 ![](https://i.imgur.com/VkHnC7h.png)
@@ -53,6 +55,7 @@
 * When user click a specific user she/he followed , the app jumps to this page, user can view the latest hobby event he/she posted.User can also click the top right button which will lead user to a map that contains all the  habit events showed on the previous page.
 ![](https://i.imgur.com/fHD22V2.png)
 
+# Menu
 * User can click the menu button anytime whenever there is a menu button on the top left corner, this page shows a pop up window with clickable options and a user name card. Menu is clickable and it will bring users to the corresponding page, and if user click the name card, the app will jump into a "my account " page.
 ![](https://i.imgur.com/FT0wUhh.png)
 
