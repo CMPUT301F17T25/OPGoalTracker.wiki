@@ -30,8 +30,6 @@
 * This is the Friends Activity page which includes all habit +  habit events posted by your friends. Users can click the map button (2) then jump into a map that shows the location of  habit events , and click the menu button (1) which leads user to a menu page.
 ![](https://i.imgur.com/9VdSmN1.png)
 
-* This page shows all the habit events appear on the previous activity (blue pin) including the user's  habit events (red pin)
-![](https://i.imgur.com/Gm5peDP.png)
 
 * This page shows a contact list when the "followed" button on click. User can view a list of friends and click for detail if user wants to view recent  habit events related to this person. User can also click + button to add a follow a new person.
 ![](https://i.imgur.com/VkHnC7h.png)
