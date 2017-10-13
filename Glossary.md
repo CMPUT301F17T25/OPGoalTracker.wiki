@@ -29,13 +29,13 @@
  
  ### **external reference**   
 
-Libraries: 
+**Libraries**: 
 [Elastic](https://www.elastic.co/guide/en/elasticsearch/client/java-api/current/index.html)
 [Google Maps](https://developers.google.com/maps/web-services/client-library)
 [GPS](https://developer.android.com/reference/android/location/Location.html)
 [Camera](https://developer.android.com/guide/topics/media/camera.html)     
 
-related products:   
+**related products**: 
 [theHabitHub](http://www.thehabithub.com/)
 
 
