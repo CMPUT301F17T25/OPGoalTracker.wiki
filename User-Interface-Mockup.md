@@ -1,6 +1,6 @@
 # User Interface Mockup:
 * This is the first page when user launch this app, Log in page, user are expected to enter their user name and password to log in as their personal OPGoalTracker account.
-![](https://i.imgur.com/Hu2WG6y.png)
+![](https://i.imgur.com/hs9Uai3.png)
 
 * This is the register page when user click "sign up" button, this activity request user to create their own account by entering a unique user ID , a password and a email address.
 ![](https://i.imgur.com/DxWaxXW.png)
