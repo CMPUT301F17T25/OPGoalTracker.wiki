@@ -1,6 +1,9 @@
 # User Interface Mockup:
 * This is the first page when user launch this app, Log in page, user are expected to enter their user name and password to log in as their personal OPGoalTracker account.
-![](https://i.imgur.com/nkQQtsi.png)
+![](https://i.imgur.com/Hu2WG6y.png)
+
+* This is the register page when user click "sign up" button, this activity request user to create their own account by entering a unique user ID , a password and a email address.
+![](https://i.imgur.com/DxWaxXW.png)
 
 * This is the Habit page. Basically, this page has a list to show all habits the user created. The task need to recur today will show on the top, in the category named "ToDo". Other habits are in the category "Not For Today" following the "ToDo" list. Each habit will show the title and the reason. User can click the floating button with "+" sign to add a new habit, or click one habit to see the detail and visual statistical status. In the detail page, user can also edit or delete it.
 ![](https://i.imgur.com/il4uAiE.png)
