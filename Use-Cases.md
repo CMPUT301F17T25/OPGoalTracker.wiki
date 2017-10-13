@@ -13,6 +13,8 @@
 + US 02.06.01 Delete Habit Event
 + US 02.07.01 Limit on Image
 
+### Profile
+
 ### Register, Log in and out
 + US 08.01.01 Register 
 + US 08.02.01 Log in 
@@ -249,6 +251,254 @@
 ||4. Large images fail to upload
 | Related Use Cases | US 02.01.01 (Add Habit Event);US 02.03.01 (Optional Photograph);US 02.05.01 (Edit Habit Event); |
 | Exceptions |   |
+
+
+
+| Use ID | US 03.01.01 |
+| --- | --- |
+| Use Case Name | Uniquely Identifiable |
+| Primary Actors | Habit Tracker |
+| Goal | Be uniquely identifiable |
+| Trigger | Participant clicks check availability on the register page |
+| Precondition | Participant is on the register page |
+| Postcondition | Participant is notified that the username is uniquely available |
+| Basic flow |
+1. Participant enters the username desired
+2. Participant presses check availability
+3. System checks if username exists already or if it is available
+4. System outputs a message if the username is available
+ |
+| Exceptions | 3. Username already exist in the system, username are unique and cannot have duplicates3.1 System displays error message &quot;username already taken&quot;3.2 Back to step 1 3. Offline Error |
+| Related Use Case | US 08.01.01 Register |
+
+| Use Case Name | US 03.02.01 |
+| --- | --- |
+| Primary Actors | Participant |
+| Goal | Edits a participant&#39;s profile |
+| Trigger | System Admin decides to edit a participant&#39;s habit event |
+| Precondition | None |
+| Postcondition | The participant&#39;s habit event is edited |
+| Basic flow |
+1. The system admin find something wrong with an event and clicks on edit
+2. The system admin makes the changes to the event in a similar fashion to how the participant would be able to edit it
+3. The systems admin clicks the update button
+4. System modifies the event and sends it to the server
+5. The systems admin is shown the edited habit event
+ |
+| Exceptions | 4.Internet Connection offline4. Elastic search server Error |
+| Related Use | US 02.05.01 Edit Habit Event |
+
+| Use Case ID | US 04.01.01 |
+| --- | --- |
+| Use Case Name | View Self Habit History |
+| Primary Actors | Participant |
+| Goal | View the Participant&#39;s habits as a list, sorted in reverse chronological order |
+| Trigger | Participant clicks on the MyHabitHistory button |
+| Precondition | Participant is logged in |
+| Postcondition | On success, Participant&#39;s habits are shown in a list sorted in reverse chronological order |
+| Basic flow |
+1. User presses the participant tab
+2. System gets a list of all user&#39;s habit activities
+3. System presents the user&#39;s habit activities
+ |
+| Exceptions | 2. Offline2.1 System alerts user that the device is offline with the message &quot;Cannot update information&quot;2.2 Presents a previously loaded version of habits instead |
+| Related Use Case | US 08.02.01 Log in |
+
+
+
+| Use Case ID | US 04.02.01 |
+| --- | --- |
+| Use Case Name | Filter Habit List |
+| Primary Actors | Participant |
+| Goal | Participant filters the habit history to show only a particular type of habit |
+| Trigger | Participant clicks on filter button on the MyHabitHistory screen |
+| Precondition | Participant is in habit history page |
+| Postcondition | On success, only habit events of the selected type are displayed |
+| Basic flow |
+1. User selects which habit type they want to filter
+2. System gets a list of habit events of that habit type
+3. System presents the list of filtered habit events
+ |
+| Exceptions | 2. Offline error2.1 Prints out an error message2.2 System searches previously loaded version of habits instead2.3 System presents a list of filtered habit events based on the previously loaded data |
+| Related Use Case | US 04.01.01 View Self Habit History |
+
+| Use Case ID | US 04.03.01 |
+| --- | --- |
+| Use Case Name | Filter By Keyword |
+| Primary Actors | Participant |
+| Goal | Participant filters the habit history to show habit activity with a specific word |
+| Trigger | Clicking the search button |
+| Precondition | Participant is in the habit history page |
+| Postcondition | On success, only habit events containing the keyword are displayed |
+| Basic flow |
+1. Participant inputs the keyword(s)
+2. System gets a list of habit events containing the keywords
+3. System presents the list of filtered habit events
+ |
+| Exceptions | 2. Offline Error2.1 Prints out an error message2.2 System searches previously loaded version of habits instead2.3 System presents a list of filtered habit events based on the previously loaded data |
+| Related Use Case | US 04.01.01 View Self Habit History |
+
+
+
+| Use Case ID | US 05.01.01 |
+| --- | --- |
+| Use Case Name | Ask To Follow |
+| Primary Actors | Participant |
+| Goal | Participant can ask another participant for permission to follow the second participant |
+| Trigger | Participant clicks the follow button on another participant&#39;s profile |
+| Precondition | Participant must be on another participant&#39;s page |
+| Postcondition | On success, participant will have asked the other participant to follow them |
+| Basic flow |
+1. User presses the follow button on another participant&#39;s profile
+2. System notifies the other participant of current participant&#39;s request
+3. System notifies the participant that a notification has been sent to the other participant
+ |
+| Exceptions | 2.Internet Connect Error2. ElasticSearch Server Error |
+| Related Use Case | US 05.02.01 Accept Follower |
+
+| Use Case ID | US 05.02.01 |
+| --- | --- |
+| Use Case Name | Accept Follower |
+| Primary Actors | Participant |
+| Goal | Participant accepts a follow request from another participant |
+| Trigger | Participant click on accept on a follow request page |
+| Precondition | Participant receives a follow request |
+| Postcondition | On success,  the participant that sent the follow request now is granted permission to view participant&#39;s habits and most recent events |
+| Basic flow |
+1. Participant clicks accepts
+2. System adds participant to sender&#39;s following list
+3. System notifies Participant that the follow request has been successfully accepted
+ |
+| Exceptions | 2. Internet Connection Error2. ElasticSearch Server Error |
+| Related Use Case | -US 05.01.01 Ask To Follow |
+
+
+
+| Use Case ID | US 05.03.01 |
+| --- | --- |
+| Use Case Name | Following Habit List |
+| Primary Actors | Participants |
+| Goal | Allow participant to view the habit and most recent event for each habit type |
+| Trigger | Participant clicks on following status screen |
+| Precondition | None |
+| Postcondition | On success, the participant is displayed a list composing of the habit and most recent even of the participant&#39;s followers |
+| Basic flow |
+1. Participant clicks on the button to display following habits
+2. System collects the habit types and events from all of the participant being followed by the participant
+3. Participant is displayed a list of habit and events
+ |
+| Exceptions | 2. Internet Connection Error2. ElasticSearch Server Error |
+| Related Use Case |   |
+
+
+
+| Use ID | US 06.01.01 |
+| --- | --- |
+| Use Case Name | Attach event location |
+| Primary Actors | Participant |
+| Goal | Add a location to a habit event |
+| Trigger | Participant clicks add location while creating the event |
+| Precondition | An habit event is being created or edited |
+| Postcondition | A location has been added to the habit event |
+| Basic flow |
+1. Participant clicks on the button to add a location
+2. System stores his current location
+3. Participant return to event creation screen and the map location has been added
+ |
+| Exceptions | 2. GPS location not found |
+| Related Use Cases | US 02.01.01 Add New Habit EventUS 02.05.01 Edit Habit Event |
+
+
+
+| Use ID | US 06.02.01 |
+| --- | --- |
+| Use Case Name | Own Habit Events Mapped |
+| Primary Actors | Participant |
+| Goal | To see the participant&#39;s habit events on a map |
+| Trigger | Clicking the map button on the list view screen |
+| Precondition | The participant is in his own habit event list screen |
+| Postcondition | On success, the participant is shown a map on which all habit events that has location added are displayed on the map |
+| Basic flow |
+1. Participant clicks on the display on map button
+2. System shows the participant a map with the events that contains a map location.
+ |
+| Exceptions | 2.GPS signal not found |
+| Related use Cases | US 04.01.01 View Self Habit HistoryUS 06.01.01 Attach event location  |
+
+
+
+| Use Case ID | US 06.03.01 |
+| --- | --- |
+| Use Case Name | Following Events Mapped |
+| Primary Actors | Participant |
+| Goal | Have the habit events of the users the participant is following on a map |
+| Trigger | Clicking the map button on the following list screen |
+| Precondition | The participant is in his following habit list screen |
+| Postcondition | The participant is shown a map with the habit events |
+| Basic flow |
+1. Participant clicks on the display on map button
+2. System shows the participant a map with all following events that have a map location
+ |
+| Exceptions | 2.GPS not found |
+| Related use Cases | US 05.03.01 Following Habits ListUS 06.01.01 Attach event location |
+
+
+
+| Use Case ID | US 06.04.01 |
+| --- | --- |
+| Use Cane Name | Highlight Event Around |
+| Primary Actors | Participant |
+| Goal | Have the events within a 5km radius of where the participant&#39;s current location highlighted |
+| Trigger | Participant presses the around me button |
+| Precondition | Participant is on the map screen with events on the map |
+| Postcondition | Events close to the participant are highlighted |
+| Basic flow |
+1. User presses the highlight around me button
+2. System gets all the events on the map and checks for events that are close enough to the user&#39;s current location
+3. System shows a new map where the events close are highlighter
+ |
+| Exceptions | 2.GPS not found |
+| Related Use Cases | US 06.01.01 Attach event locationUS 06.02.01 Own Habit Event MappedUS 06.03.01 Following Event Mapped |
+
+
+
+| Use Case ID | US 07.01.01 |
+| --- | --- |
+| Use Case Name | Change Habit Offline |
+| Primary Actors | Participant |
+| Goal | Have changes made to habits while offline synchronized once the participant gets connectivity |
+| Trigger | Participant adds, edits or removes an habit event while offline |
+| Precondition | Participant is offline |
+| Postcondition | Participant&#39;s changes will synchronize with the server once connectivity is available |
+| Basic flow |
+1. Participant makes a change to habits while offline
+2. Systems saves the changes made
+3. System awaits connectivity
+4. System synchronizes with the server when possible
+ |
+| Exceptions | 2. ElasticSearch Server Error |
+| Related Case Use | US 01.01.01 Add New HabitUS 01.04.01 Edit HabitUS 01.05.01 Delete HabitUS 02.01.01 Add New Habit EventUS 02.05.01 Edit Habit EventUS 02.06.01 Delete Habit EventUS 06.01.01 Attach event location |
+
+
+
+| Use Case Name | US 02.08.01 Admin Edit Event |
+| --- | --- |
+| Primary Actors | System Admin |
+| Goal | Edits a participant&#39;s Habit event |
+| Trigger | System Admin decides to edit a participant&#39;s habit event |
+| Precondition | None |
+| Postcondition | The participant&#39;s habit event is edited |
+| Basic flow |
+1. The system admin find something wrong with an event and clicks on edit
+2. The system admin makes the changes to the event in a similar fashion to how the participant would be able to edit it
+3. The systems admin clicks the update button
+4. System modifies the event and sends it to the server
+5. The systems admin is shown the edited habit event
+ |
+| Exceptions | 4.Internet Connection offline4. Elastic search server Error |
+| Related Use | US 02.05.01 Edit Habit Event |
+
+
 
 | Use Case ID | US 08.01.01 |
 | --- | --- |
