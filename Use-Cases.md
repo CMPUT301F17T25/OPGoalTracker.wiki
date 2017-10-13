@@ -7,7 +7,7 @@
 + US 01.08.01 View Habit Plan Status
 
 ### Habit Event
-+ US 02.02.01 Add New Habit Event
++ US 02.01.01 Add New Habit Event
 + US 02.04.01 Habit Event Detail
 + US 02.05.01 Edit Habit Event
 + US 02.06.01 Delete Habit Event
