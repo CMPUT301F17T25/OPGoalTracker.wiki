@@ -2,7 +2,7 @@
  ---- |------
  OPGoalTracker  | Name of this application 
  Participant/User  | People who uses the app for its intended purposes
- Administrator   | A class of account used to manage restrictions of the app
+ Administrator   | a class of account used to manage restrictions of the app
  Habit  | a single habit goal
  Habit event  | actions done under this habit goal
  Habit Plan  |  Plan lists what date the habit should regularly occur
@@ -25,7 +25,17 @@
  Own Habit Event Mapped  |  display habit events on map if labelled with location
  Following Event Mapped  |  display habit events from followees on map
  Highlight Event Around  |  highlight all events within 5km current location
- Change Habit offline  |  can add,edit,delete habit event when no internet connection 
+ Change Habit offline  |  can add, edit, delete habit event when no internet connection 
+ Hamburger Menu/Menu Button | button that has three bar, looks like hamburger, used to invoke menu from left side
+ Add Floating Button   | a circle button with "+" sign in the center, used to add new habit or habit event or firend
+ Calendar   | a calendar used to select a date (for a new habit)
+ Checkbox   | square box used to select something (e.g. dates in a week)
+ Upload Box   | an area on the screen which should invoke a system prompt to select file after pressing
+ Spinner   | a drop down picker, used to restrict user to select from existing option (e.g. existing habit type)
+ Changeable Text   | usually is a text box which shows the current string by default, but user can change the contents
+ Trash Bin Button  | a button looks like a trash bin, usually used to delete the item that is currently showing
+ Search Button   | a button looks like a optical len, used to invoke search bar
+ Map Button   | a button looks like a paper map, used to invoke Geolocation and Map page
  
  
  ### **External reference and open source license**   
