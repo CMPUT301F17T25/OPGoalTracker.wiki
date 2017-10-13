@@ -27,11 +27,11 @@
 ![](https://i.imgur.com/d3Mni4j.png)
 
 # Habit Events
-* This is Habit Events page. This page is a list of habit events of the user sorted in reverse chronological order. The floating button on the down-right corner is for adding new habit event. The buttons on the up-right corner are for searching and showing events on map.
-![](https://i.imgur.com/aa6q5rG.png)
+* This is Habit Events page. This page is a list of habit events of the user sorted in reverse chronological order. The floating button on the down-right corner is for adding new habit event. The buttons on the up-right corner are for searching and showing events on map. (1) Habit type (2) Comment (3) Optional photo: will not show if the user didn't upload. (4) Date (5) Add floating button: button used to add new habit event. (6) Search button: invoke search bar and filter spinner. (7) Map button: invoke Map page.
+![](https://i.imgur.com/c8JlXGX.png)
 
-* If the user press the search button on the up-right corner, this will invoke a dialog to ask the user enter a keyword of comment or select a type of habit with spinner (drop down picker). After click search button, it will update the Habit Events page with the list of result.
-![](https://i.imgur.com/lyXe553.png)
+* If the user press the search button on the up-right corner, this will invoke a dialog to ask the user enter a keyword of comment or select a type of habit with spinner (drop down picker). After click search button, it will update the Habit Events page with the list of result. (1) Search bar: a area that use can fill in keyword for searching comments. (2) Filter spinner: spinner used to select a existing habit type as filter.
+![](https://i.imgur.com/Xvk3VxL.png)
 
 * This is Add New Habit Event page. It will show if the user press the floating button with "+". In this page, the user can upload a photo (optional), choose a habit by using spinner (drop down picker), add a comment (with character number restrict), and select upload current location or not. After press create button, it will return to Habit Events button. (1) Upload box: tapping it will open a system prompt to select a photo to upload. (2) Spinner: a drop down picker to select created habit type. (3) Checkbox: used to select if upload current location or not.
 ![](https://i.imgur.com/l2JTt9o.png)
@@ -63,7 +63,7 @@
 
 # Geolocation and Maps
 
-* Every time pressing the Map button on the up-right corner of the user's Habit Events history or friend's Habit Events, it will bring the user to this page. This page will show the habit events of the user or his/her followed friends depending on which entry did they enter (from the user's Habit Events page or friend's Habit Events page). The upper half screen will show the map, and the habit events within 5 Km from current location will be shown as red and the selected one will be marked as yellow, while others will be as blue. The lower half screen will show the contents of the selected habit event (user ID and avatar, habit type, comment, photo, location and date). (1) Red pin: label the location with 5 Km around current location. (2) Yellow pin: label the selected location. (3) ID: unique identifier of user. (4) Avatar: user can upload an avatar. (5) Habit type: the task that user recurred. (6) Comment: user's comment to this habit event. (7) Optional photo: the photo uploaded by user, and will be blank if the user didn't load. (8) Date: the date that the user post this habit event. (9) Location: the location of the selected pin.
+* Every time pressing the Map button on the up-right corner of the user's Habit Events history or friend's Habit Events, it will bring the user to this page. This page will show the habit events of the user or his/her followed friends depending on which entry did they enter (from the user's Habit Events page or friend's Habit Events page). The upper half screen will show the map, and the habit events within 5 Km from current location will be shown as red and the selected one will be marked as yellow, while others will be as blue. The lower half screen will show the contents of the selected habit event (user ID and avatar, habit type, comment, photo, location and date). (1) Red pin: label the location with 5 Km around current location. (2) Yellow pin: label the selected location. (3) ID: unique identifier of user. (4) Avatar: user can upload an avatar. (5) Habit type (6) Comment (7) Optional photo: will not show if the user didn't upload. (8) Date (9) Location: the location of the selected pin.
 ![](https://i.imgur.com/n2Fv3DB.png)
 
 # Menu
