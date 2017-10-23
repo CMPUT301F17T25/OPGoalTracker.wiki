@@ -1,4 +1,4 @@
 # Storyboard:
-![](https://i.imgur.com/ERbxOgQ.png)
+![](https://i.imgur.com/x7op0i3.png)
 
 
