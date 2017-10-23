@@ -1,10 +1,10 @@
 
 # Profile
 * This is the first page when user launch this app, Log in page, user are expected to enter their user name and password to log in as their personal OPGoalTracker account.
-![](https://i.imgur.com/hs9Uai3.png)
+![](https://i.imgur.com/5ZrV5A1.png)
 
 * This is the register page when user click "sign up" button, this activity request user to create their own account by entering a unique user ID , a password and a email address.
-![](https://i.imgur.com/DxWaxXW.png)
+![](https://i.imgur.com/GR3baY3.png)
 
 * If the user login with administrator account, it will bring the user to this page. Rather than usual function of the OPGoalTracker, the admin can change setting of each restriction at there. After click Save button, changes will be saved. The admin can also add new admin account, and the new admin account can be use in the login page after clicked Add Account button. The admin can choose to delete this account by click the Trash Bin button on the right hand corner. (1) Changeable text: there shows the current value, but can also be changed to new value. (2) Trash Bin button: press to delete current admin account.
 ![](https://i.imgur.com/ZIDUrCM.png)
