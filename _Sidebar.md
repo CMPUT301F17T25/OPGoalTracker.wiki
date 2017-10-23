@@ -6,5 +6,4 @@
   * [Glossary](https://github.com/CMPUT301F17T25/OPGoalTracker/wiki/Glossary)
   * [Release Plan](https://github.com/CMPUT301F17T25/OPGoalTracker/wiki/Release-Plan)
 * [Project Part 3](https://github.com/CMPUT301F17T25/OPGoalTracker/wiki/Project-part-3-details)
-  * UML
-    * [Activity & Controller UML](https://github.com/CMPUT301F17T25/OPGoalTracker/wiki/UML-Class-Diagrams)
+  * [UML](https://github.com/CMPUT301F17T25/OPGoalTracker/wiki/UML-Class-Diagrams)
