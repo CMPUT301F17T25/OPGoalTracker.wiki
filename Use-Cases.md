@@ -493,11 +493,9 @@
 | Trigger | Participant presses the around me button |
 | Precondition | Participant is on the map screen with events on the map |
 | Postcondition | Events close to the participant are highlighted |
-| Basic flow |
-1. User presses the highlight around me button
-2. System gets all the events on the map and checks for events that are close enough to the user&#39;s current location
-3. System shows a new map where the events close are highlighter
- |
+| Basic flow |1. User presses the highlight around me button|
+||2. System gets all the events on the map and checks for events that are close enough to the user&#39;s current location|
+||3. System shows a new map where the events close are highlighter|
 | Exceptions | 2.GPS not found |
 | Related Use Cases | US 06.01.01 Attach event locationUS 06.02.01 Own Habit Event MappedUS 06.03.01 Following Event Mapped |
 
