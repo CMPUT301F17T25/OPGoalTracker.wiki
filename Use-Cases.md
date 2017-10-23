@@ -53,8 +53,8 @@
 |Post-condition	|New habit is created and it shows on the habit list|
 |Basic Flow	|1.	Participant press “ADD HABIT” button|
 ||2.	Participant goes into add habit page|
-||3.	Participant selects first textView and enters the title of habit|
-||4.	Participant selects second textView and enters reason|
+||3.	Participant selects first message input box and enters the title of habit|
+||4.	Participant selects second message input box and enters reason|
 ||5.	Participant selects third datePicker and chooses date to start|
 ||6.	Participant selects fourth DayOfWeek and plans what days of the week the habit should regularly occur|
 ||7.	Participant clicks the “SAVE” button|
@@ -67,7 +67,7 @@
 ||3.1 System displays an error|
 ||3.2 Return to step 3 with existing message|
 | | |
-||3. If participant types nothing in title textView|
+||3. If participant types nothing in title input box |
 ||3.1 System displays an error|
 ||3.2 Return to step 3 with existing message|
 | | |
@@ -75,7 +75,7 @@
 ||4.1 System displays an error|
 ||4.2 Return to step 4 with existing message|
 |  |
-||4. If participant types nothing in reason textView|
+||4. If participant types nothing in reason input box |
 ||4.1 System adds “no reason” as text|
 ||4.2 Continue to step 5|
 |    |
@@ -185,7 +185,7 @@
 ||8. Participant sends a request to server to record this event|
 ||9. Participant returns to event history list page with this new event created|
 | Related Use Cases | US 02.02.01(Optional Comment);US 02.03.01(Optional Photograph);US 02.07.01 (Limit on Image);US 06.01.01 (Current Location);US 07.01.01 (offline) |
-| Exceptions | 3. If participant types nothing in textView|
+| Exceptions | 3. If participant types nothing in message input box |
 ||3.1 System displays an error|
 ||3.2 Return to step 3 with existing message|
 ||
@@ -228,7 +228,7 @@
 ||5. Participant sends a request to server to record this event|
 ||6. Participant returns to detail page with the updated habit event|
 | Related Use Cases | US 02.02.01 (Optional Comment);US 02.03.01 (Optional Photograph);US 02.04.01 (Habit Event Detail);US 02.07.01 (Limit on Image);US 06.01.01 (Current Location);US 07.01.01 (offline); |
-| Exceptions | 3. If participant types nothing in textView for detail of event|
+| Exceptions | 3. If participant types nothing in message input box for detail of event|
 ||3.1 System displays an error
 ||3.2 Return to step 3 with existing message
 ||3. If participant choose an picture larger than 65535 bytes
@@ -534,10 +534,9 @@
 | Basic Flow |1. Participant selects register button|
 ||2. Participant goes into register page
 ||3. Participant enters a unique account name
-||4. Participant enters a password
-||5. Participant clicks finish
-||6. System Administrator verify if the account is valid or not
-||7. On success, account is created
+||4. Participant clicks finish
+||5. System Administrator verify if the account is valid or not
+||6. On success, account is created
 | Related Use Cases | US 03.01.01 (unique participant);US 07.01.01 (offline);US 08.02.01 (Log in) |
 | Exceptions | 3. Email already exists, cannot generate duplicates
 ||3.1 System displays an error
@@ -555,12 +554,12 @@
 | Trigger | Participant clicks on the log in button |
 | Preconditions | Participant is in &quot;log in page&quot; |
 | Post-condition | Enter the app and go to the home page |
-| Basic Flow |1. Participant inputs his email and password
+| Basic Flow |1. Participant inputs his userid
 ||2. Participant clicks log in
 ||3. System Administrator verifies these information
 ||4. On success, log in
 | Related Use Cases | US 03.01.01 (unique participant);US 07.01.01 (offline) |
-| Exceptions | 1. Account and password does not match
+| Exceptions | 1. Account does not exists
 ||1.1 System displays an error
 ||1.2 Back to step 1 with existing username
 ||
