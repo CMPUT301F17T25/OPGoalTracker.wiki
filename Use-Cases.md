@@ -535,11 +535,10 @@
 ||4. Participant clicks finish
 ||5. System Administrator verify if the account is valid or not
 ||6. On success, account is created
-| Related Use Cases | US 03.01.01 (unique participant);US 07.01.01 (offline);US 08.02.01 (Log in) |
+| Related Use Cases | US 03.01.01 (unique participant);US 07.01.01 (offline);US 08.02.01 (Log in) 
 | Exceptions | 3. Email already exists, cannot generate duplicates
 ||3.1 System displays an error
 ||3.2 back to step 3
-||
 ||5. Offline
 ||5.1 Cannot register when offline |
 
