@@ -14,7 +14,7 @@
 
 # Habit
 * This is the Habit page. Basically, this page has a list to show all habits the user created. The task need to recur today will show on the top, in the category named "ToDo". Other habits are in the category "Not For Today" following the "ToDo" list. Each habit will show the title and the reason. User can click the floating button with "+" sign to add a new habit, or click one habit to see the detail and visual statistical status. In the detail page, user can also edit or delete it. (1) Hamburger menu: menu button which looks like a hamburger, used to open menu. (2) Add floating button: circle button with a "+" sign, used to add new habit.
-![](https://i.imgur.com/cWrPKTd.png)
+![](https://i.imgur.com/il4uAiE.png)
 
 * This is Add New Habit Plan page. In this page, the user can add new habit. The user can add a title (with character number restrict), a reason (optional, with character number restrict), a start date, and can set recur period. After click create, it will be saved, and return to the Habit page. (1) Return button: return to Habit page. (2) Blank text: fill in with title and reason. (3) Calendar: select the start date on the calendar. (4) Checkbox: select which dates in a week planned to recur the task. (5) Create button: create this habit and return to Habit page.
 ![](https://i.imgur.com/cWrPKTd.png)
