@@ -4,12 +4,12 @@
 3. Write unit tests for model classes.
 
 # **Project Part 4**       (Due Nov 13)
-* Half-Way Prototype: 
+* Half-Way Prototype: (revised in Nov 12)
 ### For profile:
 1. regular user sign up , sign in and log out with unique ID
 2. system administrator sign in and log out with unique ID
 ### For Habit:
-1. add habit (with title =<20 characters , reason =< 30 characters and date to start)
+1. add habit 
 2. view habit
 3. edit habit
 4. delete habit
@@ -19,14 +19,20 @@
 
 ### For Habit event(action):
 1. add habit event to habit history
-2. habit event : 1) =<20 characters  2) can attach photo with maximum size 65536 bytes
-3. view habit event
-4. edit habit event
-5. delete habit event
-
+2. view habit event
+3. edit habit event
+4. delete habit event
+ 
 ### For Habit history:
 1. view habit history, sorted in reverse chronological order
 2. filter habit history list based on particular type and keyword given
+
+### For admin account
+1. in current admin account: edit changes for restrictions
+2. in current admin account: add new admin account
+3. changes in on admin will automatically be updated in all other admin accounts
+4. delete admin account
+5. if it's the last admin account, delete request cannot be achieved 
 
 ### ALSO: 
 1. contain comments describing each source code's purpose, add Javadoc
