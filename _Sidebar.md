@@ -8,4 +8,6 @@
 * [Project Part 3](https://github.com/CMPUT301F17T25/OPGoalTracker/wiki/Project-part-3-details)
   * [UML](https://github.com/CMPUT301F17T25/OPGoalTracker/wiki/UML-Class-Diagrams)
 * Project Part 4
-  * [Addressing Feedback](https://github.com/CMPUT301F17T25/OPGoalTracker/wiki/Project-Part-4----Addressing-Feedback:)
+  * [Addressing Feedback](https://github.com/CMPUT301F17T25/OPGoalTracker/wiki/Project-Part-4----Addressing-Feedback:)   
+  * [Release Plan](https://github.com/CMPUT301F17T25/OPGoalTracker/wiki/Release-Plan)
+  
