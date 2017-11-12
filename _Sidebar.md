@@ -10,4 +10,5 @@
 * Project Part 4
   * [Addressing Feedback](https://github.com/CMPUT301F17T25/OPGoalTracker/wiki/Project-Part-4----Addressing-Feedback:)   
   * [Release Plan](https://github.com/CMPUT301F17T25/OPGoalTracker/wiki/Release-Plan)
+  * [Reuse Statement](https://github.com/CMPUT301F17T25/OPGoalTracker/wiki/Reuse-Statement)
   
