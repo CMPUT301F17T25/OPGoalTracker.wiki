@@ -60,14 +60,16 @@
 
 ### For Wow Factor:      
 1. authority of system administrator    
-2. improve UI to be more organized and materialized   
- * consider more useful function can be done in this application , to be thought later..  
+
+### For Restriction:      
+1. habit title=< 20 characters    
+2. habit reason=< 30 characters
+3. habitevent optional comment =< 20 characters
+4. images size <= 65536 bytes
 
 ### ALSO:    
 1. contain comments describing each source code's purpose, add Javadoc
-2. Provide unit tests for model classes. Provide intent tests for use case    
-3. Provide the updated textual use cases and user stories
-4. update UML diagram     
+2. Provide intent tests for use case        
 5. upload video demo(within 5 min)     
 
 
