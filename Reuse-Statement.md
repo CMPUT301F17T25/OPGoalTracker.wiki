@@ -1,10 +1,10 @@
-### Implementing buttons on Action Bar   [handle actions]   
-(https://developer.android.com/training/appbar/actions.html) 
+### Get path from gallery without failing delivering Result
+  [GetPathFromGallery](https://stackoverflow.com/questions/32298985/get-path-from-gallery-without-failing-delivering-result) 
 
-### Navigation Drawer[Navigation Drawer]   
-(https://www.youtube.com/watch?v=H4R-hz56oBA)
+### Query DSL 
+[Query](https://www.elastic.co/guide/cn/elasticsearch/guide/current/query-dsl-intro.html)
 
-### Resolve .ds_store [.DS_store]   
-(https://www.jeffgeerling.com/blogs/jeff-geerling/stop-letting-dsstore-slow-you)
+### Elasticsearch with API
+[Elasticsearch](https://stackoverflow.com/questions/42388275/how-to-use-elasticsearch-api-in-android)
 
 
